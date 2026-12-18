@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.4.1
+- The MCP server starts again: `mcp` is pinned below 2, whose 2.x drops `mcp.server.fastmcp`.
+
 ## 0.4.0
 - XFA form fill (datasets injection + AcroForm /V) with Adobe Reader fallback.
 

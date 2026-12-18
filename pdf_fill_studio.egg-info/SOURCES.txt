@@ -13,6 +13,7 @@ pdf_fill_studio/mcp_server.py
 pdf_fill_studio/profile.py
 pdf_fill_studio/render_page.py
 pdf_fill_studio/serve_editor.py
+pdf_fill_studio/xfa.py
 pdf_fill_studio.egg-info/PKG-INFO
 pdf_fill_studio.egg-info/SOURCES.txt
 pdf_fill_studio.egg-info/dependency_links.txt
@@ -42,3 +43,8 @@ tests/test_profile.py
 tests/test_render.py
 tests/test_serve_editor.py
 tests/test_smoke.py
+tests/test_xfa_cli.py
+tests/test_xfa_extract.py
+tests/test_xfa_fill.py
+tests/test_xfa_fixture.py
+tests/test_xfa_single_stream.py
